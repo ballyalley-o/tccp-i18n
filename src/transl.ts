@@ -16,7 +16,7 @@ export const transl = (key: LocaleKey, params?: LocaleParams, locale: LocaleLang
 
   if (params) {
     Object.keys(params).forEach((param) => {
-      result = result.replace(new RegExp(`{${param}}`, 'g'), String(params[param]))
+      result = result.replace(new RegExp(`{${param}}`, 'g'), () => String(params[param]))
     })
   }
 
