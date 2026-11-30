@@ -12,7 +12,8 @@
     "build": "tsc --project tsconfig.json",
     "locsync": "tsx tool/locale-sync.ts",
     "locale:check": "tsx tool/locale-check.ts",
-    "prepublishOnly": "npm run locale:check && npm run build"
+    "prepublishOnly": "npm run locale:check && npm run build",
+    "test": "npm run build && node --test tests/*.test.mjs"
   },
   "publishConfig": {
     "access": "public"
